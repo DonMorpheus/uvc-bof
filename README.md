@@ -19,7 +19,7 @@ cd uvc-bof
 make
 ```
 
-Artifacts in `ObjectFiles/`:
+Rebuild with `make` into `ObjectFiles/`. Prebuilt `.o`: [Releases / objects](https://github.com/DonMorpheus/uvc-bof/releases/tag/objects) (`SHA256SUMS`):
 
 | file | what |
 |------|------|
