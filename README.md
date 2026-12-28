@@ -1,6 +1,6 @@
 # uvc-bof
 
-Havoc-compatible BOFs for a **USB UVC webcam**: live MJPG stream to an operator window, one-shot JPEG snap, and a privacy/Frame Server check.
+Maelstrom CoffeeLdr BOFs for a **USB UVC webcam**: live MJPG stream to an operator window, one-shot JPEG snap, and a privacy/Frame Server check.
 
 Implant connects **out** over TCP (same pattern as HiddenDesktop). Protocol:
 
@@ -27,7 +27,7 @@ Artifacts in `ObjectFiles/`:
 | `WebcamPrep.{x64,x86}.o` | `checkin` / `on` / `off` (registry + FrameServer, camera stays closed) |
 | `WebcamBOF.{x64,x86}.o` | disk JPEG snap (CodeXTF2) |
 
-## Havoc
+## Maelstrom
 
 Script Manager → load `uvc.py`. Interact:
 
